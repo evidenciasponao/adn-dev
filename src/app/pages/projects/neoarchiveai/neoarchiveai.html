@@ -1,11 +1,8 @@
+
 <section class="case-study">
 
-  <!-- =========================================================
-       HERO
-  ========================================================== -->
-
+  <!-- HERO -->
   <section class="hero">
-
     <div class="hero-container">
 
       <div class="hero-content">
@@ -14,50 +11,39 @@
           PROJECT CASE STUDY · 2026
         </span>
 
-        <h1>
-          NeoArchiveAI
-        </h1>
+        <h1>NeoArchiveAI</h1>
 
         <h2>
           Private AI Document Management Platform
         </h2>
 
         <p class="hero-description">
-          A secure document management platform designed to operate
-          inside private institutional networks, providing controlled
-          access to sensitive information without requiring public
-          cloud infrastructure.
+          A portable document management platform designed for
+          private infrastructure, combining secure document
+          administration, image-based OCR and AI-powered analysis.
         </p>
 
         <div class="technology-tags">
-
-          <span>Angular</span>
-          <span>ASP.NET Core</span>
+          <span>Angular 22</span>
+          <span>ASP.NET Core 10</span>
           <span>PostgreSQL</span>
-          <span>OCR</span>
-          <span>AI</span>
+          <span>Tesseract OCR</span>
+          <span>OpenAI API</span>
+          <span>Docker</span>
           <span>Private LAN</span>
-
         </div>
 
         <div class="hero-actions">
-
-
           <a
             href="https://github.com/evidenciasponao/NeoArchiveAI"
-            class="btn-primary"
+            class="btn-secondary"
             target="_blank"
-            rel="noopener noreferrer"
-            class="btn-secondary">
-
+            rel="noopener noreferrer">
             View GitHub
-
           </a>
-
         </div>
 
       </div>
-
 
       <div class="hero-preview">
 
@@ -67,7 +53,7 @@
             <span>NeoArchiveAI</span>
 
             <span class="preview-status">
-              In Development
+              Stable Release
             </span>
           </div>
 
@@ -77,18 +63,14 @@
               Intelligent Document Management
             </span>
 
-            <label>
-              Email
-            </label>
+            <label>Email</label>
 
             <input
               type="text"
               placeholder="you@example.com"
               disabled>
 
-            <label>
-              Password
-            </label>
+            <label>Password</label>
 
             <input
               type="password"
@@ -104,24 +86,17 @@
         </div>
 
         <div class="preview-footer">
-
           <span class="status-dot"></span>
-
-          Private LAN Deployment
-
+          Version 1.0.0 · Private Deployment
         </div>
 
       </div>
 
     </div>
-
   </section>
 
 
-  <!-- =========================================================
-       WHY NEOARCHIVEAI
-  ========================================================== -->
-
+  <!-- WHY NEOARCHIVEAI -->
   <section class="content-section">
 
     <div class="content-container">
@@ -137,18 +112,23 @@
       <div class="text-content">
 
         <p>
-          Organizations handle contracts, supplier records,
-          customer information and administrative documents that
-          may require strict control over where that information
-          is stored and who can access it.
+          Organizations handle contracts, administrative records,
+          supplier information and other documents that require
+          structured management, controlled access and reliable storage.
         </p>
 
         <p>
-          NeoArchiveAI was designed as a private document
-          management platform that can operate entirely inside
-          an institution's local network, reducing dependency
-          on external cloud services while maintaining a modern
-          web-based experience.
+          NeoArchiveAI provides a centralized document management
+          platform that can be deployed within an organization's
+          own infrastructure. It combines document administration,
+          user management, OCR and AI-assisted document analysis
+          through a modern web application.
+        </p>
+
+        <p>
+          The solution was designed to be portable and reproducible,
+          allowing deployment on different computers without
+          depending on a public cloud hosting platform.
         </p>
 
       </div>
@@ -158,10 +138,7 @@
   </section>
 
 
-  <!-- =========================================================
-       ARCHITECTURE
-  ========================================================== -->
-
+  <!-- ARCHITECTURE -->
   <section
     class="content-section architecture-section"
     id="architecture">
@@ -177,115 +154,58 @@
       </h2>
 
       <p class="section-description">
-        The application is structured as a layered system where
-        clients communicate with an ASP.NET Core API through the
-        institution's private network.
+        A layered architecture built with Angular, ASP.NET Core,
+        PostgreSQL and containerized deployment using Docker Compose.
       </p>
-
 
       <div class="architecture-flow">
 
         <div class="architecture-node">
-
-          <span class="node-number">
-            01
-          </span>
-
-          <h3>
-            Client
-          </h3>
-
-          <p>
-            Desktop / Android
-          </p>
-
+          <span class="node-number">01</span>
+          <h3>Client</h3>
+          <p>Desktop / Android</p>
         </div>
 
-
-        <div class="architecture-arrow">
-          →
-        </div>
-
+        <div class="architecture-arrow">→</div>
 
         <div class="architecture-node">
-
-          <span class="node-number">
-            02
-          </span>
-
-          <h3>
-            Angular
-          </h3>
-
-          <p>
-            Web Application
-          </p>
-
+          <span class="node-number">02</span>
+          <h3>Angular</h3>
+          <p>Web Application</p>
         </div>
 
-
-        <div class="architecture-arrow">
-          →
-        </div>
-
+        <div class="architecture-arrow">→</div>
 
         <div class="architecture-node">
-
-          <span class="node-number">
-            03
-          </span>
-
-          <h3>
-            ASP.NET Core
-          </h3>
-
-          <p>
-            REST API
-          </p>
-
+          <span class="node-number">03</span>
+          <h3>ASP.NET Core</h3>
+          <p>REST API</p>
         </div>
 
-
-        <div class="architecture-arrow">
-          →
-        </div>
-
+        <div class="architecture-arrow">→</div>
 
         <div class="architecture-node">
-
-          <span class="node-number">
-            04
-          </span>
-
-          <h3>
-            PostgreSQL
-          </h3>
-
-          <p>
-            Data Layer
-          </p>
-
+          <span class="node-number">04</span>
+          <h3>PostgreSQL</h3>
+          <p>Data Layer</p>
         </div>
 
       </div>
-
 
       <div class="architecture-highlight">
 
         <div class="highlight-indicator"></div>
 
         <div>
-
           <h3>
-            Private Network
+            Private Infrastructure
           </h3>
 
           <p>
-            The complete application can operate within the
-            institution's internal network without exposing
-            document data directly to the public Internet.
+            The application, database and document storage can
+            operate within an organization's local infrastructure.
+            AI analysis uses the configured OpenAI API service.
           </p>
-
         </div>
 
       </div>
@@ -295,10 +215,7 @@
   </section>
 
 
-  <!-- =========================================================
-       CORE CAPABILITIES
-  ========================================================== -->
-
+  <!-- CORE CAPABILITIES -->
   <section class="content-section capabilities-section">
 
     <div class="content-container">
@@ -311,117 +228,73 @@
         What the platform provides
       </h2>
 
-
       <div class="capabilities-grid">
 
-
         <article class="capability-card">
+          <span class="capability-number">01</span>
 
-          <span class="capability-number">
-            01
-          </span>
-
-          <h3>
-            Authentication
-          </h3>
+          <h3>Authentication</h3>
 
           <p>
-            JWT-based authentication provides controlled access
-            to the application and its protected resources.
+            JWT-based authentication and protected resources
+            provide controlled access to the application.
           </p>
-
         </article>
-
 
         <article class="capability-card">
+          <span class="capability-number">02</span>
 
-          <span class="capability-number">
-            02
-          </span>
-
-          <h3>
-            Document Management
-          </h3>
+          <h3>Document Management</h3>
 
           <p>
-            Centralized document storage with metadata,
-            file information and document details.
+            Centralized document registration, metadata,
+            categorization and local file storage.
           </p>
-
         </article>
-
 
         <article class="capability-card">
+          <span class="capability-number">03</span>
 
-          <span class="capability-number">
-            03
-          </span>
-
-          <h3>
-            OCR
-          </h3>
+          <h3>OCR Processing</h3>
 
           <p>
-            Optical character recognition provides the foundation
-            for extracting information from scanned documents.
+            Tesseract OCR extracts text from supported document
+            images, making their content available for further processing.
           </p>
-
         </article>
-
 
         <article class="capability-card">
+          <span class="capability-number">04</span>
 
-          <span class="capability-number">
-            04
-          </span>
-
-          <h3>
-            AI Analysis
-          </h3>
+          <h3>AI Analysis</h3>
 
           <p>
-            The platform is designed to extend document management
-            with intelligent analysis and AI-powered processing.
+            OpenAI-powered analysis generates document summaries,
+            keywords, suggested categories and tags.
           </p>
-
         </article>
-
 
         <article class="capability-card">
+          <span class="capability-number">05</span>
 
-          <span class="capability-number">
-            05
-          </span>
-
-          <h3>
-            Private LAN
-          </h3>
+          <h3>User Administration</h3>
 
           <p>
-            Clients can access the application through an
-            institution's internal network.
+            User management, role-based access and initial
+            administrator creation through the Admin CLI.
           </p>
-
         </article>
-
 
         <article class="capability-card">
+          <span class="capability-number">06</span>
 
-          <span class="capability-number">
-            06
-          </span>
-
-          <h3>
-            Cross-Device Access
-          </h3>
+          <h3>Cross-Device Access</h3>
 
           <p>
-            The application can be accessed from desktop browsers
-            and Android devices connected to the same network.
+            The web application can be accessed from desktop
+            browsers and Android devices connected to the same network.
           </p>
-
         </article>
-
 
       </div>
 
@@ -430,10 +303,7 @@
   </section>
 
 
-  <!-- =========================================================
-       PRIVATE LAN DEPLOYMENT
-  ========================================================== -->
-
+  <!-- PRIVATE LAN DEPLOYMENT -->
   <section class="content-section private-lan-section">
 
     <div class="content-container">
@@ -443,103 +313,49 @@
       </span>
 
       <h2>
-        Private LAN Deployment
+        Portable Docker Deployment
       </h2>
 
       <p class="section-description">
-        NeoArchiveAI is designed to operate inside an institution's
-        private network, allowing authorized users to manage
-        documents without requiring public cloud infrastructure.
+        NeoArchiveAI uses Docker Compose to coordinate its
+        application services, database and persistent storage.
+        It can be deployed on compatible computers without
+        requiring a public cloud hosting environment.
       </p>
-
 
       <div class="deployment-flow">
 
+        <div class="deployment-node">
+          <span class="node-number">01</span>
+          <h3>Client</h3>
+          <p>Desktop / Android</p>
+        </div>
+
+        <div class="deployment-arrow">→</div>
 
         <div class="deployment-node">
-
-          <span class="node-number">
-            01
-          </span>
-
-          <h3>
-            Client
-          </h3>
-
-          <p>
-            Desktop / Android
-          </p>
-
+          <span class="node-number">02</span>
+          <h3>Angular</h3>
+          <p>Nginx Web Server</p>
         </div>
 
-
-        <div class="deployment-arrow">
-          →
-        </div>
-
+        <div class="deployment-arrow">→</div>
 
         <div class="deployment-node">
-
-          <span class="node-number">
-            02
-          </span>
-
-          <h3>
-            Angular
-          </h3>
-
-          <p>
-            Web Application
-          </p>
-
+          <span class="node-number">03</span>
+          <h3>ASP.NET Core</h3>
+          <p>Docker API Container</p>
         </div>
 
-
-        <div class="deployment-arrow">
-          →
-        </div>
-
+        <div class="deployment-arrow">→</div>
 
         <div class="deployment-node">
-
-          <span class="node-number">
-            03
-          </span>
-
-          <h3>
-            ASP.NET Core
-          </h3>
-
-          <p>
-            REST API
-          </p>
-
-        </div>
-
-
-        <div class="deployment-arrow">
-          →
-        </div>
-
-
-        <div class="deployment-node">
-
-          <span class="node-number">
-            04
-          </span>
-
-          <h3>
-            PostgreSQL
-          </h3>
-
-          <p>
-            Data Layer
-          </p>
-
+          <span class="node-number">04</span>
+          <h3>PostgreSQL</h3>
+          <p>Database Container</p>
         </div>
 
       </div>
-
 
       <div class="private-network-banner">
 
@@ -548,97 +364,66 @@
         </div>
 
         <div>
-
           <h3>
             Private Network
           </h3>
 
           <p>
-            The complete application can operate within the
-            institution's internal network without exposing
-            document data directly to the public Internet.
+            Authorized devices can access the application through
+            the organization's internal network, while documents
+            and database data remain in the deployed infrastructure.
           </p>
-
         </div>
 
       </div>
 
-
       <div class="deployment-grid">
 
-
         <article class="deployment-card">
+          <span>01</span>
 
-          <span>
-            01
-          </span>
-
-          <h3>
-            Data Privacy
-          </h3>
+          <h3>Data Ownership</h3>
 
           <p>
-            Institutional documents can remain inside the
-            organization's own infrastructure.
+            Document files and database records are stored
+            within the organization's own infrastructure.
           </p>
-
         </article>
-
 
         <article class="deployment-card">
+          <span>02</span>
 
-          <span>
-            02
-          </span>
-
-          <h3>
-            Local Infrastructure
-          </h3>
+          <h3>Reproducible Installation</h3>
 
           <p>
-            The platform can operate without requiring a
-            public cloud deployment.
+            Docker Compose coordinates the services and
+            simplifies installation on different computers.
           </p>
-
         </article>
-
 
         <article class="deployment-card">
+          <span>03</span>
 
-          <span>
-            03
-          </span>
-
-          <h3>
-            Multi-Device Access
-          </h3>
+          <h3>Persistent Storage</h3>
 
           <p>
-            Authorized clients can access the application through
-            browsers connected to the same private network.
+            Database and document storage use persistent
+            volumes to preserve application data across
+            container restarts.
           </p>
-
         </article>
-
 
       </div>
-
 
       <div class="deployment-footer">
 
         <span class="status-dot"></span>
 
-        <span>
-          Private LAN Architecture
-        </span>
+        <span>Docker Compose</span>
 
-        <span class="separator">
-          |
-        </span>
+        <span class="separator">|</span>
 
-        <span>
-          Local Deployment
-        </span>
+        <span>Portable Deployment</span>
 
       </div>
 
@@ -647,10 +432,7 @@
   </section>
 
 
-  <!-- =========================================================
-       TECHNOLOGY STACK
-  ========================================================== -->
-
+  <!-- TECHNOLOGY STACK -->
   <section class="content-section technology-section">
 
     <div class="content-container">
@@ -665,21 +447,20 @@
 
       <p class="section-description">
         The project combines modern frontend development,
-        backend architecture, database management and
-        infrastructure practices.
+        backend architecture, database management, security
+        and containerized infrastructure.
       </p>
-
 
       <div class="stack-grid">
 
         <div class="stack-item">
           <strong>Frontend</strong>
-          <span>Angular · TypeScript · RxJS</span>
+          <span>Angular 22 · TypeScript · RxJS</span>
         </div>
 
         <div class="stack-item">
           <strong>Backend</strong>
-          <span>ASP.NET Core · C# · REST API</span>
+          <span>ASP.NET Core 10 · C# · REST API</span>
         </div>
 
         <div class="stack-item">
@@ -689,17 +470,17 @@
 
         <div class="stack-item">
           <strong>Security</strong>
-          <span>JWT Authentication</span>
+          <span>JWT · BCrypt · Role-Based Access</span>
         </div>
 
         <div class="stack-item">
           <strong>Intelligence</strong>
-          <span>OCR · AI Processing</span>
+          <span>Tesseract OCR · OpenAI API</span>
         </div>
 
         <div class="stack-item">
           <strong>Infrastructure</strong>
-          <span>Private LAN · Docker · GitHub Actions</span>
+          <span>Docker · Docker Compose · Persistent Volumes</span>
         </div>
 
       </div>
@@ -709,10 +490,61 @@
   </section>
 
 
-  <!-- =========================================================
-       PROJECT STATUS
-  ========================================================== -->
+  <!-- VALIDATION -->
+  <section class="content-section capabilities-section">
 
+    <div class="content-container">
+
+      <span class="section-label">
+        VALIDATION
+      </span>
+
+      <h2>
+        Tested beyond the development environment
+      </h2>
+
+      <div class="capabilities-grid">
+
+        <article class="capability-card">
+          <span class="capability-number">01</span>
+
+          <h3>Automated Tests</h3>
+
+          <p>
+            Backend test suite validated with 67 successful tests.
+          </p>
+        </article>
+
+        <article class="capability-card">
+          <span class="capability-number">02</span>
+
+          <h3>Multi-Computer Deployment</h3>
+
+          <p>
+            Installation and application functionality verified
+            on different Windows computers.
+          </p>
+        </article>
+
+        <article class="capability-card">
+          <span class="capability-number">03</span>
+
+          <h3>Cross-Device Validation</h3>
+
+          <p>
+            Application access and functionality tested using
+            desktop browsers and Android devices over a local network.
+          </p>
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROJECT STATUS -->
   <section class="content-section status-section">
 
     <div class="content-container">
@@ -726,23 +558,22 @@
           </span>
 
           <h2>
-            NeoArchiveAI is actively evolving.
+            NeoArchiveAI v1.0.0 is released.
           </h2>
 
           <p>
-            The current implementation establishes the foundation
-            for secure document management, private infrastructure,
-            OCR and future AI-powered document processing.
+            The first stable version has been published on GitHub,
+            validated on different computers and prepared for
+            reproducible deployment using Docker Compose.
           </p>
 
         </div>
-
 
         <div class="status-badge">
 
           <span class="status-dot"></span>
 
-          In Development
+          Stable Release · v1.0.0
 
         </div>
 
@@ -751,6 +582,5 @@
     </div>
 
   </section>
-
 
 </section>

@@ -1,3 +1,4 @@
+
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
@@ -18,29 +19,30 @@ export class Projects {
       image: 'projects/neoarchiveaiweb.png',
 
       problem:
-        'Organizations need to manage sensitive documents securely without necessarily exposing their information to external cloud services. NeoArchiveAI provides a centralized platform designed to operate within a private local network.',
+        'Organizations need to manage sensitive documents securely within their own infrastructure. NeoArchiveAI provides a portable document management platform with OCR and AI-powered analysis, designed for private networks and local deployment.',
 
       architecture:
-        'Angular → ASP.NET Core Web API → PostgreSQL → Private LAN',
+        'Angular 22 → ASP.NET Core 10 Web API → PostgreSQL → Docker Compose → Private LAN',
 
       technologies: [
-        'Angular',
+        'Angular 22',
         'TypeScript',
-        'RxJS',
-        'ASP.NET Core API',
+        'ASP.NET Core 10',
         'C#',
-        'JWT Authentication',
-        'PostgreSQL',
         'Entity Framework Core',
+        'PostgreSQL',
+        'JWT Authentication',
         'Clean Architecture',
-        'OCR',
-        'LAN',
+        'Tesseract OCR',
+        'OpenAI API',
+        'Docker',
+        'Docker Compose',
         'GitHub Actions'
       ],
 
       year: '2026',
 
-      status: 'In Development',
+      status: 'Live · v1.0.0',
 
       detailsUrl: '/projects/neoarchiveai',
 
@@ -57,26 +59,27 @@ export class Projects {
       image: 'projects/neoarchiveai.png',
 
       problem:
-        'Companies often struggle to organize, classify and retrieve documents efficiently. NeoArchiveAI centralizes document management and lays the foundation for AI-powered search, OCR and intelligent document processing.',
+        'Companies often struggle to organize, classify and retrieve documents efficiently. NeoArchiveAI centralizes document management and provides OCR and AI-powered document analysis within a private deployment environment.',
 
       architecture:
-        'ASP.NET Core Web API → PostgreSQL → Clean Architecture',
+        'ASP.NET Core 10 Web API → PostgreSQL → Entity Framework Core → Clean Architecture',
 
       technologies: [
-        'ASP.NET Core',
+        'ASP.NET Core 10',
         'C#',
         'Entity Framework Core',
         'PostgreSQL',
         'JWT Authentication',
         'Clean Architecture',
-        'OCR',
+        'Tesseract OCR',
+        'OpenAI API',
         'Docker',
-        'GitHub Actions'
+        'Docker Compose'
       ],
 
       year: '2026',
 
-      status: 'Live',
+      status: 'Live · v1.0.0',
 
       demoUrl: 'https://github.com/evidenciasponao/NeoArchiveAI',
 

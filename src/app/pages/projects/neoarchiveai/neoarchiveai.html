@@ -1,5 +1,75 @@
-
 <section class="case-study">
+
+  <!-- PRODUCT RELEASE / DOWNLOADS -->
+  <section class="release-section" id="download">
+    <div class="content-container">
+      <span class="section-label">PUBLIC RELEASE · VERSION 1.0.0</span>
+      <div class="release-heading">
+        <div>
+          <h2>NeoArchiveAI</h2>
+          <p class="release-lead">Gestión documental inteligente, desplegada en infraestructura privada.</p>
+          <p class="release-copy">Una plataforma web para administrar documentos, organizar categorías y usuarios, extraer texto mediante OCR y obtener análisis asistido por IA. Distribución portable mediante Docker Compose.</p>
+        </div>
+        <div class="release-version"><span class="status-dot"></span> Stable release <strong>v1.0.0</strong></div>
+      </div>
+
+      <div class="release-actions">
+        <a class="btn-primary" href="https://drive.google.com/file/d/1thEER18aVsK4_dwgiRtTb9p6tsDgB6NR/view?usp=sharing" target="_blank" rel="noopener noreferrer">Descargar NeoArchiveAI v1.0.0</a>
+        <a class="btn-secondary" href="https://github.com/evidenciasponao/NeoArchiveAI" target="_blank" rel="noopener noreferrer">Backend · GitHub</a>
+        <a class="btn-secondary" href="https://github.com/evidenciasponao/NeoArchiveAI.Web" target="_blank" rel="noopener noreferrer">Frontend · GitHub</a>
+      </div>
+
+      <div class="manual-grid">
+        <article class="manual-card">
+          <span class="manual-kicker">GUÍA DE INSTALACIÓN</span>
+          <h3>Windows 10 / 11</h3>
+          <p>Instalación con Docker Desktop y WSL2.</p>
+          <a href="https://drive.google.com/file/d/1Lk0rgaHXbVPnQ6CrC67YEYIwDAs_d-ni/view?usp=sharing" target="_blank" rel="noopener noreferrer">Consultar manual <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="manual-card">
+          <span class="manual-kicker">GUÍA DE INSTALACIÓN</span>
+          <h3>Ubuntu Server 24.04</h3>
+          <p>Instalación con Docker Engine en servidor Linux.</p>
+          <a href="https://drive.google.com/file/d/1im3LpCBpcwnpOwddWPLsGBuizYEpgDgq/view?usp=sharing" target="_blank" rel="noopener noreferrer">Consultar manual <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+
+      <div class="release-note">La aplicación se ejecuta en infraestructura propia y puede utilizarse desde equipos de escritorio o Android conectados a la red local. El análisis con IA utiliza la API de OpenAI configurada por el administrador.</div>
+    </div>
+  </section>
+
+  <!-- REAL APPLICATION SCREENSHOTS -->
+  <section class="screenshots-section" id="screenshots">
+    <div class="content-container">
+      <span class="section-label">PRODUCT TOUR</span>
+      <h2>NeoArchiveAI en funcionamiento</h2>
+      <p class="section-description">Capturas reales de la versión 1.0.0. Se ocultaron datos de cuenta e identificadores para esta publicación.</p>
+      <div class="screenshots-grid">
+        <figure class="screenshot-card screenshot-card-featured">
+          <a href="/projects/neoarchiveai/neoarchiveai-01.webp" target="_blank" rel="noopener noreferrer"><img src="/projects/neoarchiveai/neoarchiveai-01.webp" alt="Pantalla de inicio de sesión de NeoArchiveAI con datos de cuenta ocultos" loading="lazy"></a>
+          <figcaption><strong>01 · Inicio de sesión</strong><span>Acceso protegido a la plataforma.</span></figcaption>
+        </figure>
+        <figure class="screenshot-card">
+          <a href="/projects/neoarchiveai/neoarchiveai-02.webp" target="_blank" rel="noopener noreferrer"><img src="/projects/neoarchiveai/neoarchiveai-02.webp" alt="Panel principal de NeoArchiveAI" loading="lazy"></a>
+          <figcaption><strong>02 · Panel principal</strong><span>Acceso a los módulos del sistema.</span></figcaption>
+        </figure>
+        <figure class="screenshot-card">
+          <a href="/projects/neoarchiveai/neoarchiveai-03.webp" target="_blank" rel="noopener noreferrer"><img src="/projects/neoarchiveai/neoarchiveai-03.webp" alt="Listado y gestión de documentos" loading="lazy"></a>
+          <figcaption><strong>03 · Gestión documental</strong><span>Listado, descarga y administración de documentos.</span></figcaption>
+        </figure>
+        <figure class="screenshot-card">
+          <a href="/projects/neoarchiveai/neoarchiveai-04.webp" target="_blank" rel="noopener noreferrer"><img src="/projects/neoarchiveai/neoarchiveai-04.webp" alt="Detalle de documento con metadatos y acciones OCR e IA" loading="lazy"></a>
+          <figcaption><strong>04 · Detalle del documento</strong><span>Metadatos y herramientas de procesamiento.</span></figcaption>
+        </figure>
+        <figure class="screenshot-card screenshot-card-wide">
+          <a href="/projects/neoarchiveai/neoarchiveai-05.webp" target="_blank" rel="noopener noreferrer"><img src="/projects/neoarchiveai/neoarchiveai-05.webp" alt="Resultado de extracción OCR y análisis de documento con IA" loading="lazy"></a>
+          <figcaption><strong>05 · OCR y análisis con IA</strong><span>Texto extraído, resumen, palabras clave, categoría sugerida y etiquetas.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+
 
   <!-- HERO -->
   <section class="hero">
@@ -534,6 +604,16 @@
           <p>
             Application access and functionality tested using
             desktop browsers and Android devices over a local network.
+          </p>
+        </article>
+
+        <article class="capability-card">
+          <span class="capability-number">04</span>
+
+          <h3>Linux Deployment</h3>
+
+          <p>
+            Clean installation and deployment validated on Ubuntu Server 24.04.
           </p>
         </article>
 

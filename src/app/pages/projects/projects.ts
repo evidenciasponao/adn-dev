@@ -15,6 +15,7 @@ export class Projects {
     {
       title: 'NeoArchiveAI',
       subtitle: 'Private AI Document Management Platform',
+      
 
       image: 'projects/neoarchiveaiweb.png',
 
@@ -45,6 +46,8 @@ export class Projects {
       status: 'Live · v1.0.0',
 
       detailsUrl: '/projects/neoarchiveai',
+      
+      installUrl: '/projects/neoarchiveai/install',
 
       demoUrl: 'https://github.com/evidenciasponao/NeoArchiveAI',
 

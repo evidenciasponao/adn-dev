@@ -1,0 +1,289 @@
+
+.install-page {
+  background: #0f172a;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.install-container {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
+
+/* HERO */
+
+.install-hero {
+  padding: 6rem 0 5rem;
+  background:
+    radial-gradient(
+      ellipse at 80% 20%,
+      rgba(37, 99, 235, .15),
+      transparent 60%
+    ),
+    #0f172a;
+}
+
+.install-label {
+  display: inline-block;
+  margin-bottom: 1.2rem;
+  color: #60a5fa;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.install-hero h1 {
+  margin: 0;
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.install-hero h2 {
+  margin: 1rem 0;
+  color: #94a3b8;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+}
+
+.install-intro,
+.install-description {
+  max-width: 760px;
+  color: #94a3b8;
+  line-height: 1.8;
+}
+
+.install-intro {
+  font-size: 1.05rem;
+}
+
+.release-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  margin-top: 1.2rem;
+  padding: .65rem 1rem;
+  border: 1px solid rgba(34, 197, 94, .25);
+  border-radius: 30px;
+  background: rgba(34, 197, 94, .08);
+  color: #86efac;
+  font-size: .85rem;
+  font-weight: 700;
+}
+
+.release-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+}
+
+.install-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.install-button,
+.guide-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .85rem 1.3rem;
+  border-radius: 8px;
+  font-size: .9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: .2s ease;
+}
+
+.install-button:hover,
+.guide-button:hover {
+  transform: translateY(-2px);
+}
+
+.install-button.primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+.install-button.secondary {
+  border: 1px solid #475569;
+  color: #fff;
+}
+
+/* INSTALLATION */
+
+.install-section {
+  padding: 5rem 0;
+  background: #111c32;
+}
+
+.install-section h2,
+.install-footer-section h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+}
+
+.install-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.install-card {
+  padding: 2rem;
+  border: 1px solid rgba(96, 165, 250, .18);
+  border-radius: 16px;
+  background: #1e293b;
+}
+
+.install-card-label {
+  color: #60a5fa;
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.install-card h3 {
+  margin: 1rem 0;
+  font-size: 1.5rem;
+}
+
+.install-card p,
+.install-card li {
+  color: #94a3b8;
+  line-height: 1.7;
+}
+
+.install-card ul {
+  padding-left: 1.2rem;
+  margin: 1.2rem 0;
+}
+
+.guide-button {
+  margin-top: .8rem;
+  border: 1px solid #60a5fa;
+  color: #60a5fa;
+}
+
+.guide-button:hover {
+  background: #2563eb;
+  color: #fff;
+}
+
+/* SCREENSHOTS */
+
+.screenshots-section {
+  background: #0f172a;
+}
+
+.screenshots-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.screenshot-card {
+  min-width: 0;
+  margin: 0;
+  padding: 1rem;
+  overflow: hidden;
+  border: 1px solid rgba(96, 165, 250, .18);
+  border-radius: 14px;
+  background: #1e293b;
+}
+
+.screenshot-card a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 250px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #0f172a;
+}
+
+.screenshot-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.screenshot-card figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  padding-top: 1rem;
+  color: #94a3b8;
+  font-size: .85rem;
+  line-height: 1.5;
+}
+
+.screenshot-card figcaption strong {
+  color: #fff;
+  font-size: .95rem;
+}
+
+.screenshot-wide {
+  grid-column: 1 / -1;
+}
+
+.screenshot-wide a {
+  height: 320px;
+}
+
+/* FOOTER */
+
+.install-footer-section {
+  padding: 4rem 0;
+  background: #111c32;
+}
+
+.install-footer-section p {
+  max-width: 750px;
+  color: #94a3b8;
+  line-height: 1.8;
+}
+
+.install-footer-section span {
+  display: inline-block;
+  margin-top: 1.5rem;
+  color: #60a5fa;
+  font-size: .8rem;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  .install-hero {
+    padding: 4rem 0;
+  }
+
+  .install-grid,
+  .screenshots-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .install-actions {
+    flex-direction: column;
+  }
+
+  .install-button {
+    width: 100%;
+  }
+
+  .screenshot-card a,
+  .screenshot-wide a {
+    height: 220px;
+  }
+
+  .screenshot-wide {
+    grid-column: auto;
+  }
+}

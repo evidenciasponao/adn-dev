@@ -155,8 +155,22 @@
                 GitHub
               </a>
 
+              <!-- INSTALLATION GUIDE -->
+@if (project.installUrl) {
+
+  <a
+    [routerLink]="project.installUrl"
+    class="btn-install"
+  >
+    Install
+  </a>
+
+}
+
 
             </div>
+
+            
 
 
           </div>

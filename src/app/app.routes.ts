@@ -28,6 +28,14 @@ export const routes: Routes = [
   },
 
   {
+  path: 'projects/neoarchiveai/install',
+  loadComponent: () =>
+    import('./pages/projects/neoarchiveinstall/neoarchiveinstall').then(
+      m => m.Neoarchiveinstall
+    )
+},
+
+  {
     path: 'contact',
     loadComponent: () =>
       import('./pages/contact/contact').then(m => m.Contact)
